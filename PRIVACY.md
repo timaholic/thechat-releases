@@ -1,6 +1,6 @@
 # Gainware Chat — Privacy Policy
 
-*Effective: July 24, 2026*
+*Effective: December 22, 2026*
 
 Gainware Chat is a voice-to-text intercom for live production crews. It is built to keep everything on your own devices and your own local network.
 
@@ -20,7 +20,7 @@ Gainware Chat is a voice-to-text intercom for live production crews. It is built
 
 ## The Mac app
 
-The Mac version sold directly by Gainware validates its license key with our sales platform (Polar.sh) when you activate it. That check sends the license key you typed and nothing else. The iOS and watchOS apps have no license system and make no such request.
+From version 1.2.0, the Mac app is free and makes no license check. Versions 1.1.2 and earlier check their license key with our sales platform (Polar.sh). The iOS and watchOS apps make no such request.
 
 ## Changes
 
