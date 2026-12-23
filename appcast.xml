@@ -3,6 +3,15 @@
     <channel>
         <title>The Chat</title>
         <item>
+            <title>1.2.0</title>
+            <pubDate>Tue, 22 Dec 2026 21:26:15 -0700</pubDate>
+            <link>https://github.com/timaholic/thechat-releases/releases</link>
+            <sparkle:version>2026122201</sparkle:version>
+            <sparkle:shortVersionString>1.2.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://github.com/timaholic/thechat-releases/releases/download/v1.2.0/GainwareChat-1.2.0.dmg" length="4370724" type="application/octet-stream" sparkle:edSignature="rksULXDTuu22wIUuHnovQ1CMa9+4zGP6L0sXdaoKMq9ye606AMnipAfSZgLza+X0Nri9prdOn/rKCux6aKXDAQ=="/>
+        </item>
+        <item>
             <title>1.1.2</title>
             <pubDate>Tue, 04 Aug 2026 23:18:07 -0600</pubDate>
             <link>https://github.com/timaholic/thechat-releases/releases</link>
@@ -19,15 +28,6 @@
             <sparkle:shortVersionString>1.1.1</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
             <enclosure url="https://github.com/timaholic/thechat-releases/releases/download/v1.1.1/GainwareChat-1.1.1.dmg" length="4509398" type="application/octet-stream" sparkle:edSignature="ZbnLH0UtRPgUQlAdwyw922AuXAVRcXG0FaCTZEIc18SzCoWY0EPwnhjzscsbx3VQgr83CL8x06LMLYHbPozXCw=="/>
-        </item>
-        <item>
-            <title>1.1.0</title>
-            <pubDate>Mon, 03 Aug 2026 22:53:53 -0600</pubDate>
-            <link>https://github.com/timaholic/thechat-releases/releases</link>
-            <sparkle:version>2026080310</sparkle:version>
-            <sparkle:shortVersionString>1.1.0</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <enclosure url="https://github.com/timaholic/thechat-releases/releases/download/v1.1.0/GainwareChat-1.1.0.dmg" length="4509516" type="application/octet-stream" sparkle:edSignature="NMrHVsrjAc+dObF2nwyNJbuq9ExwCssIzbpuZHmMN46BuCPoNiY1cN2KvbgxDW5ptX7E42cOfmu5vZa8vMNwCw=="/>
         </item>
     </channel>
 </rss>
