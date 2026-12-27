@@ -3,6 +3,28 @@
     <channel>
         <title>The Chat</title>
         <item>
+            <title>1.4.0</title>
+            <pubDate>Sat, 26 Dec 2026 22:36:14 -0700</pubDate>
+            <link>https://github.com/timaholic/thechat-releases/releases</link>
+            <sparkle:version>2026122601</sparkle:version>
+            <sparkle:shortVersionString>1.4.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<!DOCTYPE html>
+<html><head><meta charset="utf-8">
+<style>body{font:13px -apple-system,sans-serif;margin:14px;line-height:1.45}h2{font-size:15px;margin:0 0 8px}li{margin-bottom:6px}@media(prefers-color-scheme:dark){body{color:#e8e8e8;background:transparent}}</style>
+</head><body>
+<h2>Gainware Chat 1.4.0</h2>
+<ul>
+<li><b>The app in your language.</b> German, Spanish, French, Italian, Portuguese (Brazil), Dutch and Japanese, alongside English. The web viewer follows each visitor's browser language.</li>
+<li><b>Choose your speech language.</b> Settings ▸ Audio ▸ Speech language starts on your system language and lists every language your device can transcribe on its own.</li>
+<li><b>Speech-to-text is on-device only.</b> Your audio is never sent to Apple's servers. If your device has no on-device model for your language, pick a listed language or install your dictation language in System Settings ▸ Keyboard ▸ Dictation.</li>
+<li><b>Nobody else has to update.</b> Works in the same session as 1.2.0.</li>
+</ul>
+</body></html>
+]]></description>
+            <enclosure url="https://github.com/timaholic/thechat-releases/releases/download/v1.4.0/GainwareChat-1.4.0.dmg" length="4448113" type="application/octet-stream" sparkle:edSignature="lWESG2ohNK1BFaLQIdFftmGxYcCAPZDjqFdLeM3YrA62B9Lpa+YedRAh37UgRNqtkUU/zkfC+NF04cA2IaE9AA=="/>
+        </item>
+        <item>
             <title>1.2.0</title>
             <pubDate>Tue, 22 Dec 2026 21:26:15 -0700</pubDate>
             <link>https://github.com/timaholic/thechat-releases/releases</link>
