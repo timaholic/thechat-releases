@@ -2,6 +2,10 @@
 <rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
     <channel>
         <title>The Chat</title>
+        <item xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle"><title>1.5.1</title><pubDate>Wed, 30 Dec 2026 05:53:26 +0000</pubDate><link>https://github.com/timaholic/thechat-releases/releases/tag/v1.5.1</link><sparkle:version>2026122911</sparkle:version><sparkle:shortVersionString>1.5.1</sparkle:shortVersionString><sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion><description>&lt;h2&gt;Gainware Chat 1.5.1&lt;/h2&gt;
+&lt;p&gt;Hands-free now sends the finished transcript automatically when your voice is clear, even after a long pause. A saved draft stays in the text field while new spoken messages go straight to the conversation.&lt;/p&gt;
+&lt;p&gt;Speech recognition stays on your device. It can mishear words, especially around other voices. Choose Review when you want to check a message before sending.&lt;/p&gt;
+</description><enclosure url="https://github.com/timaholic/thechat-releases/releases/download/v1.5.1/GainwareChat-1.5.1.dmg" type="application/octet-stream" length="145696274" sparkle:edSignature="rnb4LwBZN0JoQZM/vxJc9AT8APwQ32Vswibnxy9GWBVii6JOy/wejqnpPzG6YgDrlXHsCKaEqQKDeeXwMSiTDA==" /></item>
         <item xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle"><title>1.5.0</title><pubDate>Wed, 30 Dec 2026 03:59:35 +0000</pubDate><link>https://github.com/timaholic/thechat-releases/releases/tag/v1.5.0</link><sparkle:version>2026122910</sparkle:version><sparkle:shortVersionString>1.5.0</sparkle:shortVersionString><sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion><description>&lt;h2&gt;Gainware Chat 1.5.0&lt;/h2&gt;
 &lt;p&gt;Start a show muted, check inputs in private and keep the crew in sync with Show Desk.&lt;/p&gt;
 &lt;ul&gt;
