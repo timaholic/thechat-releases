@@ -2,6 +2,17 @@
 <rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
     <channel>
         <title>The Chat</title>
+        <item xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle"><title>1.5.0</title><pubDate>Wed, 30 Dec 2026 03:59:35 +0000</pubDate><link>https://github.com/timaholic/thechat-releases/releases/tag/v1.5.0</link><sparkle:version>2026122910</sparkle:version><sparkle:shortVersionString>1.5.0</sparkle:shortVersionString><sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion><description>&lt;h2&gt;Gainware Chat 1.5.0&lt;/h2&gt;
+&lt;p&gt;Start a show muted, check inputs in private and keep the crew in sync with Show Desk.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Request Ready or Hold responses, pin handover notes and bookmark messages.&lt;/li&gt;
+&lt;li&gt;Hand hosting to another operator or prepare a standby for emergency takeover. Choose whether the original host stays in control if standby disappears.&lt;/li&gt;
+&lt;li&gt;Recover a shared feed after an interruption. Recovery data stays on the host for up to 12 hours and clears when you shut down the show.&lt;/li&gt;
+&lt;li&gt;Reduce steady noise and review uncertain transcripts before posting. English automatic sending checks Apple Speech against a second on-device reading from Whisper. Audio stays on the device.&lt;/li&gt;
+&lt;li&gt;Read shared messages and send a quick call to Everyone from a connected Apple Watch.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Mixed crews can use basic chat with 1.4. Update the host and standby to 1.5 for protected takeover. Older hosts cannot confirm delivery. The bundled English model adds about 141 MiB to the installed Mac and iOS apps.&lt;/p&gt;
+</description><enclosure url="https://github.com/timaholic/thechat-releases/releases/download/v1.5.0/GainwareChat-1.5.0.dmg" type="application/octet-stream" length="144052186" sparkle:edSignature="9kwPsDHf8a8tG0s0mMhZyl8qd1GQSos8SI656APgfiPpy6FvMDSrgSkessda8MJqClsmZs9Wsitcsx14iOi9AA==" /></item>
         <item>
             <title>1.4.0</title>
             <pubDate>Sat, 26 Dec 2026 22:36:14 -0700</pubDate>
